@@ -1,1 +1,1 @@
-Welcome to the cyberfish-firmware wiki!
+Welcome to the manafish-firmware wiki!
